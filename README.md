@@ -54,8 +54,5 @@ streamlit run app.py
 ## 📊 Results
 The model achieved an R² score of approximately 0.904 on validation data.
 
-## 👩‍💻 Author
-Mohana K
-
 ## 📌 Note
 This project uses the Ames Housing dataset. Predicted prices are estimates and do not represent current market prices.
